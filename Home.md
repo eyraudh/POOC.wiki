@@ -7,6 +7,7 @@ Ce projet avait pour but de compléter un rover (dont le wiki est trouvable [ici
 | servomoteur HS-485HB  |   3        |  Mouvement des bras et de la pince |
 | micro-servo FS90  | 2             |   Fermeture et ouverture de la pince |
 | moteur pas à pas Nema17  | 1          |    Rotation au niveau de la base |
+| encodeur rotatif waveshare  | 4          |    Enregistrement des mouvement de la pince de commande |
 ## Budget approximatif
 
 ## Bilan
