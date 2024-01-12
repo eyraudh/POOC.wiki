@@ -11,6 +11,8 @@ Ce projet avait pour but de compléter un rover (dont le wiki est trouvable [ici
 | moteur pas à pas Nema17  | 1          |    Rotation au niveau de la base |
 | encodeur rotatif waveshare  | 4          |    Enregistrement des mouvement de la pince de commande |
 
+## Scénario d'Utilisation
+
 ## Budget approximatif
 
 ## Bilan
