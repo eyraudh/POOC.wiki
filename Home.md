@@ -1,2 +1,11 @@
-#Présentation générale du projet
+# Projet Objet Connecté
+Ce projet avait pour but de compléter un rover déjà présent au fablab, l'ajout d'un bras mécanique équipé d'une pince, permettant la préhension d'objets au sol, la commande du bras se faisait par bluetooth à l'aide d'un autre bras équipé d'encodeurs rotatifs. Notre équipe constituée de Hadrien Eyraud, Maxime Lhermite, Arthur Pinto Rosa et Dorian Voland 
+
+## Liste du Matériel Utilisé
+
+## Budget approximatif
+
+## Bilan
+
+## Extensions Possibles
 
