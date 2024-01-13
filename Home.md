@@ -33,5 +33,5 @@ Si d'autres trames sont reçues avant que le dernier ordre reçu soit totalement
 ## Extensions Possibles
 
 * Support qui monte et qui descend sous le rover pour le stabiliser et éviter qu'il bascule lorsqu'un objet est saisi
-* Servo-moteurs plus puissants et plus légère afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé
+* Servo-moteurs plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé
 * Encodeurs rotatifs avec de la résistance / éléments appliquant une résistance pour maintenir les articulations du bras miniature dans leur position (et ainsi pouvoir le manipuler dans une configuration debout, plus réaliste)
