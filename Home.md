@@ -40,7 +40,7 @@ Si d'autres trames sont reçues avant que le dernier ordre reçu soit totalement
 | Pince                      | 46g          | 0.2€/g         | 0,92      |
 | bras                       | 79g          | 0.2€/g         | 1,58      |
 | Base du bras               | 38g          | 0.2€/g         | 0,76      |
-| Contrôleur du bras         | 64g          |                | 1,28      |
+| Contrôleur du bras         | 64g          | 0.2€/g         | 1,28      |
 | Total                      |              |                | 181,54    |
 
 ## Bilan
