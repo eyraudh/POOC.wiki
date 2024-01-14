@@ -28,27 +28,48 @@ Si d'autres trames sont reçues avant que le dernier ordre reçu soit totalement
 
 ## Budget approximatif
 
-| Matériel                   | Quantité | Prix unité | Total  |   |
-|----------------------------|----------|------------|--------|---|
-| Arduino Uno                | 2        | 25         | 50     |   |
-| Module Bluetooth HC-05     | 2        | 9          | 18     |   |
-| Servomoteur HS-485HB       | 3        | 22         | 66     |   |
-| Micro-servo FS90           | 2        | 7          | 14     |   |
-| Moteur pas à pas Nema17    | 1        | 15         | 15     |   |
-| Encodeur rotatif waveshare | 4        | 3.5        | 14     |   |
-| Impression                 |          |            |        |   |
-| Pince                      | 46g      | 0.2€/g     | 0,92   |   |
-| bras                       | 79g      | 0.2€/g     | 1,58   |   |
-| Base du bras               | 38g      | 0.2€/g     | 0,76   |   |
-|                            |          |            |        |   |
-|                            |          |            |        |   |
-|                            |          |            |        |   |
-|                            |          |            | 180,26 |   |
+| **Matériel**               | **Quantité** | **Prix unité** | **Total** |
+|----------------------------|--------------|----------------|-----------|
+| Arduino Uno                | 2            | 25             | 50        |
+| Module Bluetooth HC-05     | 2            | 9              | 18        |
+| Servomoteur HS-485HB       | 3            | 22             | 66        |
+| Micro-servo FS90           | 2            | 7              | 14        |
+| Moteur pas à pas Nema17    | 1            | 15             | 15        |
+| Encodeur rotatif waveshare | 4            | 3.5            | 14        |
+| **Impression**             |              |                |           |
+| Pince                      | 46g          | 0.2€/g         | 0,92      |
+| bras                       | 79g          | 0.2€/g         | 1,58      |
+| Base du bras               | 38g          | 0.2€/g         | 0,76      |
+|                            |              |                | 180,26    |
 
 ## Bilan
+
+L'objectif initial de notre projet était de compléter un rover par l'ajout d'un bras mécanique équipé d'une pince, capable de préhension d'objets au sol et dans l'environnement proche du bras. Le contrôle de ce bras se fait via un autre bras miniature équipé d'encodeurs rotatifs, dont les positions sont transmises par Bluetooth au bras sur le rover pour reproduction des mouvements.
+
+### Réalisations et Défis
+
+Le projet s'est déroulé avec succès, marqué par plusieurs réalisations notables et quelques défis. Les principaux accomplissements incluent :
+
+- L'assemblage et la programmation réussis d'un bras mécanique fonctionnel, fixé sur le rover.
+- L'implémentation efficace de la communication Bluetooth entre le bras miniature et le bras sur le rover.
+- L'utilisation d'encodeurs rotatifs pour le contrôle du bras, qui a nettement amélioré la précision et l'impression du mouvement.
+
+Cependant, nous avons rencontré un défi majeur : les servomoteurs initialement choisis (HS-485HB) ne possédaient pas suffisamment de force pour lever le bras. Cette limitation a été surmontée en intégrant des ressorts pour compenser le manque de force, permettant ainsi au bras de fonctionner comme prévu et de remplir le cahier des charges.
+
+### Leçons Apprises
+
+Ce projet a été une opportunité d'apprentissage importante pour notre équipe. Nous avons tiré plusieurs leçons, notamment :
+
+- L'importance de tester tous les composants dans des conditions réelles avant leur intégration finale.
+- La nécessité d'avoir une compréhension approfondie des capacités et des limites de chaque composant utilisé.
+
+### Conclusion 
+
+En conclusion, bien que le projet ait rencontré des difficultés, notamment en ce qui concerne la capacité de levage des servos, ces défis ont été surmontés avec succès. Le projet a finalement atteint tous ses objectifs. Les résultats obtenus sur cette preuve de concept permettent de voir les limites de notre concept et les éléments a modifié ou à conserver avant une possible construction pour une utilisation réelle. 
 
 ## Extensions Possibles
 
 * Support qui monte et qui descend sous le rover pour le stabiliser et éviter qu'il bascule lorsqu'un objet est saisi
-* Servo-moteurs plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé
+* Servo-moteurs plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé, ou utilisation de vérin pour avoir plus de force sur les articulations.
 * Encodeurs rotatifs avec de la résistance / éléments appliquant une résistance pour maintenir les articulations du bras miniature dans leur position (et ainsi pouvoir le manipuler dans une configuration debout, plus réaliste)
+* Ajouter du "grip" a la pince pour avoir une meilleure préhension des objets, ainsi qu'un capteur de pression afin de ne pas endommager la pince ou l'objet quel tien.
