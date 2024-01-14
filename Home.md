@@ -28,6 +28,23 @@ Si d'autres trames sont reçues avant que le dernier ordre reçu soit totalement
 
 ## Budget approximatif
 
+| Matériel                   | Quantité | Prix unité | Total  |   |
+|----------------------------|----------|------------|--------|---|
+| Arduino Uno                | 2        | 25         | 50     |   |
+| Module Bluetooth HC-05     | 2        | 9          | 18     |   |
+| Servomoteur HS-485HB       | 3        | 22         | 66     |   |
+| Micro-servo FS90           | 2        | 7          | 14     |   |
+| Moteur pas à pas Nema17    | 1        | 15         | 15     |   |
+| Encodeur rotatif waveshare | 4        | 3.5        | 14     |   |
+| Impression                 |          |            |        |   |
+| Pince                      | 46g      | 0.2€/g     | 0,92   |   |
+| bras                       | 79g      | 0.2€/g     | 1,58   |   |
+| Base du bras               | 38g      | 0.2€/g     | 0,76   |   |
+|                            |          |            |        |   |
+|                            |          |            |        |   |
+|                            |          |            |        |   |
+|                            |          |            | 180,26 |   |
+
 ## Bilan
 
 ## Extensions Possibles
