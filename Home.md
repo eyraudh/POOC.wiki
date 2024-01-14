@@ -28,7 +28,7 @@ Si d'autres trames sont reçues avant que le dernier ordre reçu soit totalement
 
 ## Budget approximatif
 
-| **Matériel**               | **Quantité** | **Prix unité** | **Total** |
+| **Matériel**               | **Quantité** | **Prix unitaire** | **Total** |
 |----------------------------|--------------|----------------|-----------|
 | Arduino Uno                | 2            | 25             | 50        |
 | Module Bluetooth HC-05     | 2            | 9              | 18        |
