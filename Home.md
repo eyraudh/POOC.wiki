@@ -66,11 +66,13 @@ Ce projet a été une opportunité d'apprentissage importante pour notre équipe
 
 ### Conclusion 
 
-En conclusion, bien que le projet ait rencontré des difficultés, notamment en ce qui concerne la capacité de levage des servos, ces défis ont été surmontés avec succès. Le projet a finalement atteint tous ses objectifs. Les résultats obtenus sur cette preuve de concept permettent de voir les limites de notre concept et les éléments a modifié ou à conserver avant une possible construction pour une utilisation réelle. 
+En conclusion, bien que le projet ait rencontré des difficultés, notamment en ce qui concerne la capacité de levage des servos, ces défis ont été surmontés avec succès. Le projet a finalement atteint tous ses objectifs. Les résultats obtenus sur cette preuve de concept permettent de voir les limites de notre concept et les éléments à modifier ou à conserver avant une possible construction pour une utilisation réelle. 
 
 ## Extensions Possibles
 
-* Support qui monte et qui descend sous le rover pour le stabiliser et éviter qu'il bascule lorsqu'un objet est saisi
-* Servo-moteurs plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé, ou utilisation de vérin pour avoir plus de force sur les articulations.
-* Encodeurs rotatifs avec de la résistance / éléments appliquant une résistance pour maintenir les articulations du bras miniature dans leur position (et ainsi pouvoir le manipuler dans une configuration debout, plus réaliste)
-* Ajouter du "grip" a la pince pour avoir une meilleure préhension des objets, ainsi qu'un capteur de pression afin de ne pas endommager la pince ou l'objet quel tien.
+Au terme de ce projet, nous pouvons déjà envisager plusieurs pistes d'amélioration à notre projet telles que :
+
+* L'ajout d'un support/trépied qui monte et qui descend sous le rover pour le stabiliser et éviter qu'il bascule lorsqu'un objet plus lourd est saisi à l'aide de la pince
+* Le remplacement des servo-moteurs par des modèles plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé, ou utilisation de vérin pour avoir plus de force sur les articulations
+* Le remplacement des encodeurs rotatifs par des modèles avec de la résistance ou l'ajout d'éléments appliquant une résistance au niveau des encodeurs pour maintenir les articulations du bras miniature dans leur position. On  pourrait ainsi le manipuler dans une configuration debout, plus réaliste
+* L'ajout de "grip" à la pince pour avoir une meilleure préhension des objets, ainsi qu'un capteur de pression afin de ne pas endommager la pince ou l'objet qu'elle tient.
