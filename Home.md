@@ -76,3 +76,7 @@ Au terme de ce projet, nous pouvons déjà envisager plusieurs pistes d'amélior
 * Le remplacement des servo-moteurs par des modèles plus puissants et plus légers afin d'avoir plus d'amplitude de contrôle sur les mouvements du bras motorisé, ou utilisation de vérin pour avoir plus de force sur les articulations
 * Le remplacement des encodeurs rotatifs par des modèles avec de la résistance ou l'ajout d'éléments appliquant une résistance au niveau des encodeurs pour maintenir les articulations du bras miniature dans leur position. On  pourrait ainsi le manipuler dans une configuration debout, plus réaliste
 * L'ajout de "grip" à la pince pour avoir une meilleure préhension des objets, ainsi qu'un capteur de pression afin de ne pas endommager la pince ou l'objet qu'elle tient.
+
+## Remerciements
+
+Nous remercions Germain et Noé de l'équipe du fablab pour le temps qu'ils ont passé à nous former aux différents appareils et à leurs propositions d'améliorations de la pince connecté.
